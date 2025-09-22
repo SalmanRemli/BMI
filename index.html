@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- tailwind -->
+     <!-- <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+     <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script> -->
+     <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+     <!-- Tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://i.postimg.cc/JnWD5KFX/icon.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Cinzel:wght@400..900&family=Crimson+Pro:ital,wght@0,200..900;1,200..900&family=Croissant+One&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Forum&family=Hind:wght@300;400;500;600;700&family=Iceland&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Kings&family=Lexend+Deca:wght@100..900&family=Lexend:wght@100..900&family=Nova+Square&family=Princess+Sofia&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Redressed&family=Roboto+Slab:wght@100..900&family=Tangerine:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- remixicon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+        integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+         <style>
+    body {
+      background-image: url("https://images.pexels.com/photos/1229356/pexels-photo-1229356.jpeg?cs=srgb&dl=pexels-anush-1229356.jpg&fm=jpg");
+      background-size: cover;       /* make image cover the screen */
+      background-repeat: no-repeat; /* prevent tiling */
+      background-attachment: fixed; /* keep it fixed when scrolling */
+      background-position: center;  /* center the image */
+    }
+  </style>
+</head>
+<body style="background-color: rgb(215, 250, 220);">
+
+     <nav class="bg-white border-gray-200 ">
+        <div class="flex flex-wrap justify-between items-center mx-auto max-w-screen-xl">
+            <a href="" class="flex items-center space-x-3 rtl:space-x-reverse">
+                <img src="https://png.pngtree.com/png-clipart/20230922/original/pngtree-bmi-cartoon-vector-illustration-depicting-medical-concept-unhealthy-vector-body-vector-png-image_12724237.png" class="h-30" alt="Flowbite Logo" />
+            </a>
+            <h1 class="">My BMI Calculator</h1>
+            <!-- <div id="login"
+                class="flex items-center space-x-3 rtl:space-x-reverse bg-white border border-amber-500 rounded-full py-2 px-4 cursor-pointer group hover:bg-amber-500 hover:scale-105 hover:border-transparent">
+                <img src="./images/login.png" alt="login" class="h-6">
+                <a href="#" class="text-base font-semibold group-hover:text-amber-950">Login</a>
+            </div> -->
+        </div>
+    </nav>
+    
+  <div class="container mt-5 rounded-lg bg-white/50 p-6 m-8">
+     <div class="row">
+    <div class="col-4"></div>
+
+    <div class="col-4 text-center p-5">
+        <h5>GENDER</h5>
+        <div class="gender d-flex justify-content-center mt-2">
+            <div class="male me-5">
+                <input type="radio" id="m" name="fav_language" value="HTML">
+                <label for="html">MALE</label><br>
+            </div>
+            <div>
+                <input type="radio" id="f" name="fav_language" value="CSS">
+                <label for="css">FEMALE</label><br>
+            </div>
+        </div> <br>
+        <div class="info d-flex justify-content-center">
+            <div class="age m-3">
+                <label for="height"><h5>Age</h5></label>
+                <input type="text" class="text-input" name="" id="age" placeholder="Enter your age">
+            </div>
+            <div class="height m-3">
+                <label for="height"><h5>Height</h5></label>
+                <input type="text" class="text-input" name="" id="height" placeholder="Enter your height">
+            </div>
+            <div class="weight m-3">
+                <label for="height"><h5>Weight</h5></label>
+                <input type="text" class="text-input" name="" id="weight" placeholder="Enter your weight">
+            </div>
+        </div>
+        <div><br>
+            <button onclick="calculate()" class="btn btn-success">Submit</button>
+        </div>
+        <!-- ✅ Result section -->
+    <div id="result" class="mt-4">
+    <!-- BMI result will appear here -->
+    </div>
+
+    </div>
+  </div>
+
+    <div class="col-4"></div>
+   </div>
+</body>
+<!-- link JS -->
+ <script src="./script.js"></script>
+</html>
